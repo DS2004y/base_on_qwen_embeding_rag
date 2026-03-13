@@ -1,0 +1,2 @@
+# base_on_qwen_embeding_rag
+基于阿里大模型和向量模型的rag对话系统支持自主上传文档并且解析
